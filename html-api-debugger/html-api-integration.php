@@ -216,6 +216,7 @@ function get_tree( string $html, array $options ): array {
 		 * prefix before mapping the processor depth onto the local cursor.
 		 */
 		$processor_depth = $processor->get_current_depth();
+
 		/*
 		 * Invariant assertion, not an expected runtime path. The fragment's
 		 * context node is never popped (the processor's root-node guard stops
